@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewarden — an open-world crossing of the Isle of Auralis</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0a2632; overflow: hidden; }
+  body { display: grid; place-items: center; font-family: system-ui, sans-serif; }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block; border-radius: 6px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.55);
+    touch-action: none; cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Tidewarden open world game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
